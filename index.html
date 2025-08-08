@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toolitex - Descargá la App</title>
+    <link rel="icon" type="image/png" href="img/logodef.png">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Iconos (Lucide) -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'brand-red': '#FF2A60',
+                        'brand-red-dark': '#D92453',
+                        'light-gray': '#F7F7F7',
+                        'brand-green': '#C9FBBE',
+                        'brand-blue': '#3B82F6',
+                        'brand-purple': '#300037',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="text-gray-800">
+
+ 
+    <header class="bg-white/80 backdrop-blur-sm py-4 px-6 md:px-12 sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="#">
+                <img src="img/logodef.png" alt="Logo de Toolitex" class="h-16 w-auto">
+            </a>
+            <a href="https://toolitex-final-master-yu47af.laravel.cloud/" class="bg-brand-purple text-white font-semibold py-2 px-5 rounded-lg hover:bg-opacity-90 transition-colors">
+                Descargar App
+            </a>
+        </div>
+    </header>
+
+    
+    <section class="bg-light-gray">
+        <div class="container mx-auto px-6 py-20 text-center">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-brand-purple leading-tight">Tu negocio textil, <br class="hidden md:block">en la palma de tu mano.</h1>
+            <p class="mt-4 text-lg md:text-xl max-w-2xl mx-auto text-gray-600">
+                La herramienta definitiva para gestionar tu PyME. Controlá pedidos, stock y proveedores con nuestra nueva app.
+            </p>
+            <div class="mt-16">
+                <div class="flex justify-center">
+                    <img src="img/Group 2.png" alt="Toolitex en todos los dispositivos - Desktop, Tablet y Móvil" class="w-full max-w-6xl shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="download" class="py-20 px-4 bg-white">
+        <div class="container mx-auto max-w-4xl">
+            <div class="bg-brand-purple text-white p-8 md:p-12 rounded-2xl shadow-lg grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div class="text-center md:text-left">
+                    <h2 class="text-3xl font-bold">Descargá la App Gratis</h2>
+                    <p class="mt-2 text-gray-300">Escaneá el código QR o encontranos en tu tienda de aplicaciones.</p>
+                     <div class="mt-6 flex justify-center md:justify-start space-x-4">
+                        <a href="https://toolitex-final-master-yu47af.laravel.cloud/" class="bg-white text-black py-2 px-4 rounded-lg flex items-center space-x-2 hover:bg-gray-700 transition-colors">
+                            <img src="img/icons8-mac-os-100.png" alt="App Store" class="w-6 h-6">
+                            <div>
+                                <p class="text-xs">Descargar en la</p>
+                                <p class="text-md font-semibold">App Store</p>
+                            </div>
+                        </a>
+                        <a href="https://toolitex-final-master-yu47af.laravel.cloud/" class="bg-white text-black py-2 px-4 rounded-lg flex items-center space-x-2 hover:bg-gray-700 transition-colors">
+                            <img src="img/icons8-google-play-100.png" alt="Google Play" class="w-6 h-6">
+                            <div>
+                                <p class="text-xs">DISPONIBLE EN</p>
+                                <p class="text-md font-semibold">Google Play</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="flex justify-center">
+                    <div class="bg-white p-4 rounded-lg shadow-md">
+                        <img src="img/qr-code.png" alt="Código QR para descargar la app Toolitex" class="w-48 h-48">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="features" class="py-20 text-center px-4 bg-light-gray">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-gray-900 mb-12">Beneficios de usar la App</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div class="p-6">
+                    <div class="w-16 h-16 bg-brand-green rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="smartphone" class="w-8 h-8 text-brand-purple"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Gestioná desde cualquier lugar</h3>
+                    <p class="text-gray-600">Revisá pedidos, actualizá el stock y contactá a tus proveedores estés donde estés.</p>
+                </div>
+                <div class="p-6">
+                    <div class="w-16 h-16 bg-brand-green rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="bar-chart-2" class="w-8 h-8 text-brand-purple"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Controlá tu stock en tiempo real</h3>
+                    <p class="text-gray-600">Evitá quiebres de stock con información actualizada al instante desde tu celular.</p>
+                </div>
+                <div class="p-6">
+                    <div class="w-16 h-16 bg-brand-green rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="bell" class="w-8 h-8 text-brand-purple"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Notificaciones instantáneas</h3>
+                    <p class="text-gray-600">Recibí alertas de nuevos pedidos o mensajes importantes directamente en tu dispositivo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white pt-8 pb-6 border-t">
+        <div class="container mx-auto text-center text-gray-500">
+            <p>&copy; 2025 Toolitex. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
